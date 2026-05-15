@@ -1,0 +1,220 @@
+/* Remove espaçamentos padrões da página */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estiliza o corpo principal */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* Banner principal do topo */
+.sc_caroline_banner{
+    width: 100%;
+    height: 70vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Imagem grande do banner */
+.sc_caroline_banner_img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Camada escura sobre a imagem */
+.sc_caroline_overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.45);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Título principal */
+.sc_caroline_titulo{
+    color: white;
+    font-size: 4rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Subtítulo */
+.sc_caroline_subtitulo{
+    color: white;
+    font-size: 1.2rem;
+    text-align: center;
+    width: 80%;
+    max-width: 700px;
+}
+
+/* Container dos cards */
+.sc_caroline_cards_container{
+    width: 90%;
+    margin: 60px auto;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Card individual */
+.sc_caroline_card{
+    width: 260px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+.sc_caroline_card:hover{
+    transform: translateY(-10px);
+}
+
+/* Imagem do card */
+.sc_caroline_card_img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Conteúdo do card */
+.sc_caroline_card_conteudo{
+    padding: 20px;
+}
+
+/* Título dos cards */
+.sc_caroline_card_conteudo h2{
+    margin-bottom: 10px;
+    color: #d63384;
+}
+
+/* Texto dos cards */
+.sc_caroline_card_conteudo p{
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Área do texto centralizado */
+.sc_caroline_texto{
+    width: 100%;
+    padding: 80px 20px;
+
+    background: linear-gradient(135deg, #d63384, #7b2cbf);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* Texto central */
+.sc_caroline_texto h2{
+    color: white;
+    font-size: 2rem;
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+/* Footer da página */
+.sc_caroline_footer{
+    background: #111;
+    padding: 25px;
+
+    text-align: center;
+}
+
+/* Texto do footer */
+.sc_caroline_footer p{
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Responsividade para tablets */
+@media(max-width: 900px){
+
+    /* Ajusta o título do banner */
+    .sc_caroline_titulo{
+        font-size: 3rem;
+    }
+
+    /* Ajusta tamanho do texto */
+    .sc_caroline_texto h2{
+        font-size: 1.6rem;
+    }
+
+}
+
+/* Responsividade para celulares */
+@media(max-width: 600px){
+
+    /* Banner menor em celular */
+    .sc_caroline_banner{
+        height: 60vh;
+    }
+
+    /* Título menor */
+    .sc_caroline_titulo{
+        font-size: 2.2rem;
+    }
+
+    /* Subtítulo menor */
+    .sc_caroline_subtitulo{
+        font-size: 1rem;
+    }
+
+    /* Cards ocupam mais espaço */
+    .sc_caroline_card{
+        width: 100%;
+    }
+
+    /* Texto central reduzido */
+    .sc_caroline_texto h2{
+        font-size: 1.3rem;
+    }
+/* Tema da Mulher-Gato */
+.sc_caroline_mulher_gato{
+    background:
+    linear-gradient(135deg, #050505, #1a1a1a);
+
+    transition: 0.6s;
+}
+
+/* Muda visual dos cards */
+.sc_caroline_mulher_gato .sc_caroline_card{
+    background: rgba(20,20,20,0.9);
+    color: white;
+
+    border: 1px solid #c9a227;
+}
+
+/* Muda título dos cards */
+.sc_caroline_mulher_gato h2{
+    color: #c9a227;
+}
+
+/* Muda footer */
+.sc_caroline_mulher_gato .sc_caroline_footer{
+    background: black;
+}
+}
